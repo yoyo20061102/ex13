@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercise 13 - CSS Transitions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background-color: #ffffff;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: #ffb6c1; /* light pink */
+      margin-bottom: 24px;
+      padding: 6px;
+      box-sizing: border-box;
+      font-size: 18px;
+      color: #111111;
+      transition: width 0.4s ease, height 0.4s ease;
+    }
+
+    /* Square 1 becomes longer (wider) on hover */
+    .square1:hover {
+      width: 360px;
+    }
+
+    /* Square 2 becomes larger (wider and taller) on hover */
+    .square2:hover {
+      width: 150px;
+      height: 150px;
+    }
+  </style>
+</head>
+<body>
+  <div class="box square1">1</div>
+  <div class="box square2">2</div>
+</body>
+</html>
